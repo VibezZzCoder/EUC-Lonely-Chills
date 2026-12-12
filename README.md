@@ -11,7 +11,7 @@ computer, a phone or a tablet.
 
 <p align="center"><img src="media/title.png" width="760" alt="The title screen: the EUC Lonely Chills wordmark and its menu beside the rider standing on First Light's trail in the morning"></p>
 
-> **Version 1.0.2.** Six trails on one island, every
+> **Version 1.0.3.** Six trails on one island, every
 > one with checkpoints; three have marked shortcuts and four hide lines to
 > find. Four medals to earn on each trail, a ghost of your best run and free
 > ride.
@@ -21,8 +21,8 @@ computer, a phone or a tablet.
 **Point where you want to go.** Hold the mouse button or a finger on the spot
 where you want the rider to go, or push the stick or the keys that way, as
 seen on screen, and the wheel leans, carves and follows. Further from the
-rider (or a stick pushed further) is faster. Let go and it rolls to a stop;
-point back against the way you are riding to brake hard.
+rider (or a stick pushed further) is faster. Let go to roll to a stop.
+Point straight back to brake at speed or turn around when slow.
 
 **Read the ground.** Fast corners need room: brake before the turn, not in
 it. Loose ground (gravel, leaves, sand, snow and ice) slides, rock grips, and
@@ -49,7 +49,7 @@ island is yours.
 | Action | Mouse (Point steering) | Keyboard | Controller |
 |---|---|---|---|
 | Ride (point where you want to go) | Hold the **left button** there (further from the rider is faster) | **W A S D** or the **arrow keys** | Left stick (push further to go faster) or the D-pad; **RT** rides on |
-| Brake | Hold **behind** the rider, against the way they ride (let go to roll to a stop) | Point back the other way (let go to roll to a stop) | **LT**, or point the stick back |
+| Brake | At speed, hold **behind** the rider | Point straight back at speed | **LT**, or point straight back at speed |
 | Hop | Click the **right button** (or the wheel, which hops on the press) | **Space** or **J** | **A** (✕ on PlayStation) |
 | Charge a bigger hop | Hold the **right button**, let go to hop | Hold **Shift** or **X** | Hold **LB** or **X** (□) |
 | Back to the last checkpoint | The **⚑** chip at the bottom | **R** | **Y** (△) |
